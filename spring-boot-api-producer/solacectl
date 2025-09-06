@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel='icon' type='image/png' href='/favicon.png'>
+<link rel='stylesheet' type='text/css' href='/index.css?v=5'><title>Login to Solace Support</title></head><body><div id="topBlackBar">
+		</div>
+        <div id="menu-overlay"></div>
+		<div id=whitebar>
+		<div id=logo><a target="_blank" href="https://www.solace.com"><img height="38" width="140" src="/solace.png" alt="Solace"></a></div>
+		</div>
+<div>
+<br>
+<p>By accessing this material you agree that you shall hold all Solace proprietary information in strict confidence and shall not disclose any such information to any third party, nor use any proprietary information for any purpose other than the support and maintenance of Solace products.</p>
+</div>
+<br>
+<form action="#" method="POST">
+<fieldset class="login">
+<legend>SSO login</legend><br/>
+<input type="hidden" name="sso-login-submit" value="sso-login"/>
+<input type="submit" name="submit" value="Login" /><input type="hidden" name="location" value="/download/solacectl/latest/solacectl-macos"/></fieldset>
+</form>
+<br>
+<form action="#" method="POST">
+<fieldset class="login">
+<legend>Login</legend><br/>
+<label for="username">Username: </label><br/><input id="username" type="text" name="username" autocomplete="off" /><br/><br/>
+<label for="password">Password: </label><br/><input id="password" type="password" name="password" autocomplete="off" /><br/><br/>
+<input type="hidden" name="login-submit" value="login"/>
+<input type="submit" name="submit" value="Login" />
+</fieldset>
+</form>
+<br>
+<div id="diverror"></div><input type="hidden" name="location" value="/download/solacectl/latest/solacectl-macos"/></body></html>

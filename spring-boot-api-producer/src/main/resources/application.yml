@@ -3,11 +3,14 @@ server:
   error.include-message: always
 
 solace:
-  hostUrl: "tcp://localhost:55555"
+  hostUrl: "tcp://34.59.136.248:31275"
   vpnName: "default"
-  userName: "default"
-  password: "default"
+  userName: "admin"
+  password: "admin"
   reconnectionAttempts: "20"
   connectionRetriesPerHost: "5"
-  topicName: "solace/samples/java/direct/pub/"
+  topicName: "solace"
+  topicName2: "solace2"
+  topicQueue: "solace"
+  queue: "queue"
 

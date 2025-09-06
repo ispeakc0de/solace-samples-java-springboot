@@ -10,11 +10,14 @@ import org.springframework.context.annotation.Configuration;
 @Getter
 @Setter
 public class SolaceConfigProperties {
-    private String hostUrl;
-    private String vpnName;
-    private String userName;
-    private String password;
+    private String hostUrl ="http://localhost:8008";
+    private String vpnName="default";
+    private String userName="admin";
+    private String password="admin";
     private String reconnectionAttempts;
     private String connectionRetriesPerHost;
-    private String topicName;
+    private String topicName="flight/boarding/fl1234/yow/ewr";
+    private String topicName2="flight/boarding/fl1234/yow/ewr";
+    private String queue = "queue";
+    private String topicQueue = "solace";
 }
